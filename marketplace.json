@@ -1,0 +1,20 @@
+{
+  "name": "loong-frontend-standard",
+  "displayName": "Frontend Standard",
+  "version": "1.0.0",
+  "description": "提供前端代码生成规范，确保生成的前端代码符合现代语法、组件化开发和最佳实践。当需要生成前端文件时调用此skill。",
+  "author": "Your Name",
+  "repository": "https://github.com/beyondOurself/frontend-standard-skill",
+  "license": "MIT",
+  "tags": ["frontend", "vue", "javascript", "html", "css", "code-style", "best-practices"],
+  "category": "Code Quality",
+  "compatibility": {
+    "claude": ">=1.0",
+    "codex": ">=1.0",
+    "chatgpt": ">=1.0"
+  },
+  "installation": {
+    "method": "copy",
+    "path": ".trae/skills/frontend-standard"
+  }
+}
